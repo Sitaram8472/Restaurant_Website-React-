@@ -1,0 +1,27 @@
+.about_main {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fff8f0, #ffe5d1);
+}
+
+.about_container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.about_container h2 {
+  font-size: 2.4rem;
+  color: #d35400;
+  margin-bottom: 20px;
+}
+
+.about_container p {
+  font-size: 1.15rem;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.about_container strong {
+  color: #c0392b;
+}

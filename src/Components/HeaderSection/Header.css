@@ -1,0 +1,70 @@
+/* Header.css */
+
+.Header {
+  width: 100%;
+  background-color: #1e1e1e; /* Dark theme for elegance */
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.nav img {
+  height: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav img:hover {
+  transform: scale(1.05);
+}
+
+.nav-link {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-link li a {
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-link li a:hover {
+  color: #f5b942; /* Golden hover for restaurant vibe */
+  transform: translateY(-2px);
+}
+
+.login {
+  color: #fff;
+  font-size: 20px;
+  background: #c3a66d;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.login:hover {
+  background: #ffcc66;
+  transform: scale(1.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nav-link {
+    display: none; /* You can later replace this with a hamburger menu */
+  }
+}

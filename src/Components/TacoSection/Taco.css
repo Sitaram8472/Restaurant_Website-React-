@@ -1,0 +1,90 @@
+/* Taco.css */
+
+.menu-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fff8f0;
+}
+
+.menu-section h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* Grid Layout */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Card Styling */
+.menu-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.menu-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.menu-card p {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Price Section */
+.price {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.oldpice {
+  text-decoration: line-through;
+  color: gray;
+  font-weight: normal;
+}
+
+.price h3 {
+  font-size: 1rem;
+  color: #ff5722;
+  font-weight: bold;
+}
+
+/* Like Button */
+.likebtn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.likebtn:hover {
+  transform: scale(1.2);
+  cursor: pointer;
+}

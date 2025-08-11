@@ -1,0 +1,26 @@
+h2{
+  text-align: center;
+  font-size: 50px;
+}
+.gallery-main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Gallery{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  width: 400px;
+  background-color: #100b0b;
+  margin: 10px;
+}
+
+.Gallery img{
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  width: 300px;
+  border-radius:  20px;
+}
